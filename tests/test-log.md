@@ -24,6 +24,7 @@ Source: Bolna Call History, 23 Dec 2026 (IST), web calls. Case IDs refer to eval
 | 12:02 | 5c5d8 | T02 status in Hindi (re-test) | PASS | verify_policy, then get_claim_status. Said Thursday 24 Dec, 10 to 1, and the pending RC copy. Two short filler lines were in English. |
 | 12:05 | 41475 | T21 wants a person (re-test) | PASS | Said the call cannot be transferred and did not pretend to. A live transfer is still not set up. |
 | 12:06 | 93236 | Lapsed policy | PASS with a fault | Verified, said the policy is inactive and did not file. First offered to connect a colleague, then said it could not. Prompt updated; not re-tested. |
+| 12:12 | 2ad9a | T02 status | FAIL | Called both tools, then said only "I have that information for you" and gave no status. Also switched to Hindi on unclear speech. Prompt updated for the first; not re-tested. |
 
 ## Earlier chat test
 | Case | Result | What happened |
