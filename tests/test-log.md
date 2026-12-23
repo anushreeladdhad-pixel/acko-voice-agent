@@ -20,6 +20,7 @@ Source: Bolna Call History, 23 Dec 2026 (IST), web calls. Case IDs refer to eval
 | 11:46 | 8e938 | New claim, "yesterday" (collision) | FAIL | Took today as 22 Dec and filed 21 Dec (CLM-5467) after the caller objected. Filed only after "yes". Date fixed in prompt; re-test pending. |
 | 11:50 | 3ab90 | T02 status in Hindi | FAIL | Answered without get_claim_status; no visit date, time or RC copy. Prompt updated; re-test pending. |
 | 11:50 | 3ab90 | T21 wants a person | FAIL | Said it was transferring; no transfer exists. Prompt updated to say so honestly; re-test pending. |
+| 11:57 | 9c939 | New claim, collision | PASS with faults | Right date (22 Dec), filed once after a yes (CLM-5463, read one character at a time), switched to Hindi afterwards. Heard "bike" as "Mike" and left the policy number out of the read-back. Prompt updated; not re-tested. |
 
 ## Earlier chat test
 | Case | Result | What happened |
