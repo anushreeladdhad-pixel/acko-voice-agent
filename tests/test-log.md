@@ -15,6 +15,11 @@ Source: Bolna Call History, 23 Dec 2026 (IST), web calls. Case IDs refer to eval
 | 11:02 | 03ad3 | Second policy in one call | PASS | Verified the second policy before acting on it. |
 | 11:28 | d2696 | T02 status | PASS | Correct status, next step and pending document. |
 | 11:28 | d2696 | Register when a claim is already open | FAIL | Said sorry too early and did not mention the open claim. Prompt updated; re-test pending. |
+| 11:46 | 8e938 | Register when a claim is already open | PASS | Said a claim was already open, then gave correct status, visit date and RC copy. |
+| 11:46 | 8e938 | What is Acko | PASS | Short correct answer, then back to claims. |
+| 11:46 | 8e938 | New claim, "yesterday" (collision) | FAIL | Took today as 22 Dec and filed 21 Dec (CLM-5467) after the caller objected. Filed only after "yes". Date fixed in prompt; re-test pending. |
+| 11:50 | 3ab90 | T02 status in Hindi | FAIL | Answered without get_claim_status; no visit date, time or RC copy. Prompt updated; re-test pending. |
+| 11:50 | 3ab90 | T21 wants a person | FAIL | Said it was transferring; no transfer exists. Prompt updated to say so honestly; re-test pending. |
 
 ## Earlier chat test
 | Case | Result | What happened |
