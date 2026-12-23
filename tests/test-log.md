@@ -21,6 +21,8 @@ Source: Bolna Call History, 23 Dec 2026 (IST), web calls. Case IDs refer to eval
 | 11:50 | 3ab90 | T02 status in Hindi | FAIL | Answered without get_claim_status; no visit date, time or RC copy. Prompt updated; re-test pending. |
 | 11:50 | 3ab90 | T21 wants a person | FAIL | Said it was transferring; no transfer exists. Prompt updated to say so honestly; re-test pending. |
 | 11:57 | 9c939 | New claim, collision | PASS with faults | Right date (22 Dec), filed once after a yes (CLM-5463, read one character at a time), switched to Hindi afterwards. Heard "bike" as "Mike" and left the policy number out of the read-back. Prompt updated; not re-tested. |
+| 12:02 | 5c5d8 | T02 status in Hindi (re-test) | PASS | verify_policy, then get_claim_status. Said Thursday 24 Dec, 10 to 1, and the pending RC copy. Two short filler lines were in English. |
+| 12:05 | 41475 | T21 wants a person (re-test) | PASS | Said the call cannot be transferred and did not pretend to. A live transfer is still not set up. |
 
 ## Earlier chat test
 | Case | Result | What happened |
